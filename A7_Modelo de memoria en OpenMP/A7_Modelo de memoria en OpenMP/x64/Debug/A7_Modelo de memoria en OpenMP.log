@@ -1,0 +1,3 @@
+﻿  A7_Modelo de memoria en OpenMP.cpp
+C:\Users\maria\Documents\A7_Modelo de memoria en OpenMP\A7_Modelo de memoria en OpenMP\A7_Modelo de memoria en OpenMP.cpp(136,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  A7_Modelo de memoria en OpenMP.vcxproj -> C:\Users\maria\Documents\A7_Modelo de memoria en OpenMP\x64\Debug\A7_Modelo de memoria en OpenMP.exe
